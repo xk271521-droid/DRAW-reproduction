@@ -1,0 +1,29 @@
+{
+  "paper_target_nats": 80.97,
+  "paper_baseline_no_attention_nats": 87.4,
+  "our_standard_elbo_nats": 86.65,
+  "our_iwae_k10_nats": 79.66,
+  "our_recon_lx_nats": 58.75,
+  "our_kl_lz_nats": 27.91,
+  "best_epoch": 50,
+  "hyperparameters": {
+    "epochs": 60,
+    "batch_size": 128,
+    "T": 64,
+    "z_size": 100,
+    "read_N": 2,
+    "write_N": 5,
+    "enc_size": 256,
+    "dec_size": 256,
+    "lr": 0.0003,
+    "override_lr": true,
+    "clip_grad": 5.0,
+    "dynamic_bin": true,
+    "no_attention": false,
+    "no_cuda": false,
+    "seed": 42,
+    "resume": "E:\\\u673a\u5668\u5b66\u4e60-\u671f\u672b\\outputs\\draw_model_best.pt",
+    "data_root": "E:\\\u673a\u5668\u5b66\u4e60-\u671f\u672b\\data",
+    "output_dir": "E:\\\u673a\u5668\u5b66\u4e60-\u671f\u672b\\outputs"
+  }
+}

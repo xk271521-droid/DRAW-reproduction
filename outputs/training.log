@@ -1,0 +1,435 @@
+[DRAW Setup] Running on device: cuda
+[GPU Details] NVIDIA GeForce RTX 5060 Laptop GPU
+[Dataset] Loading Binarized MNIST (batch_size=128)...
+[Dataset] Train samples: 60000, Test samples: 10000
+[Model Config] T=64, z_size=100, read_N=2, write_N=5, enc_size=256, dec_size=256
+[Training] Commencing 20 epochs training...
+  Epoch [1/20] Batch [150/469] Loss: 200.95 (Lx: 198.61, Lz: 2.34)
+  Epoch [1/20] Batch [300/469] Loss: 196.70 (Lx: 194.07, Lz: 2.63)
+  Epoch [1/20] Batch [450/469] Loss: 190.99 (Lx: 187.69, Lz: 3.30)
+  Epoch [1/20] Batch [469/469] Loss: 194.49 (Lx: 190.24, Lz: 4.25)
+=== Epoch [1/20] Finished (199.1s) ===
+    Train Loss: 208.96 nats | Test Loss: 189.23 nats (Lx: 184.67, Lz: 4.56)
+    [Checkpoint] New best test loss: 189.23 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [2/20] Batch [150/469] Loss: 166.20 (Lx: 155.04, Lz: 11.15)
+  Epoch [2/20] Batch [300/469] Loss: 169.76 (Lx: 154.25, Lz: 15.51)
+  Epoch [2/20] Batch [450/469] Loss: 153.34 (Lx: 134.64, Lz: 18.71)
+  Epoch [2/20] Batch [469/469] Loss: 154.79 (Lx: 136.15, Lz: 18.64)
+=== Epoch [2/20] Finished (187.8s) ===
+    Train Loss: 167.23 nats | Test Loss: 147.76 nats (Lx: 129.04, Lz: 18.72)
+    [Checkpoint] New best test loss: 147.76 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [3/20] Batch [150/469] Loss: 146.42 (Lx: 126.10, Lz: 20.32)
+  Epoch [3/20] Batch [300/469] Loss: 135.77 (Lx: 112.17, Lz: 23.60)
+  Epoch [3/20] Batch [450/469] Loss: 139.83 (Lx: 112.41, Lz: 27.41)
+  Epoch [3/20] Batch [469/469] Loss: 126.30 (Lx: 102.45, Lz: 23.85)
+=== Epoch [3/20] Finished (187.2s) ===
+    Train Loss: 140.85 nats | Test Loss: 130.56 nats (Lx: 105.52, Lz: 25.04)
+    [Checkpoint] New best test loss: 130.56 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [4/20] Batch [150/469] Loss: 132.52 (Lx: 103.40, Lz: 29.11)
+  Epoch [4/20] Batch [300/469] Loss: 127.71 (Lx: 100.93, Lz: 26.78)
+  Epoch [4/20] Batch [450/469] Loss: 123.49 (Lx: 95.93, Lz: 27.56)
+  Epoch [4/20] Batch [469/469] Loss: 121.47 (Lx: 94.67, Lz: 26.80)
+=== Epoch [4/20] Finished (184.8s) ===
+    Train Loss: 127.29 nats | Test Loss: 120.84 nats (Lx: 94.28, Lz: 26.56)
+    [Checkpoint] New best test loss: 120.84 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [5/20] Batch [150/469] Loss: 122.03 (Lx: 95.62, Lz: 26.41)
+  Epoch [5/20] Batch [300/469] Loss: 125.00 (Lx: 95.16, Lz: 29.84)
+  Epoch [5/20] Batch [450/469] Loss: 123.79 (Lx: 96.47, Lz: 27.32)
+  Epoch [5/20] Batch [469/469] Loss: 122.43 (Lx: 93.33, Lz: 29.10)
+=== Epoch [5/20] Finished (183.7s) ===
+    Train Loss: 120.45 nats | Test Loss: 115.99 nats (Lx: 88.28, Lz: 27.71)
+    [Checkpoint] New best test loss: 115.99 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [6/20] Batch [150/469] Loss: 116.37 (Lx: 88.14, Lz: 28.23)
+  Epoch [6/20] Batch [300/469] Loss: 110.71 (Lx: 82.92, Lz: 27.79)
+  Epoch [6/20] Batch [450/469] Loss: 111.76 (Lx: 83.32, Lz: 28.45)
+  Epoch [6/20] Batch [469/469] Loss: 116.49 (Lx: 87.39, Lz: 29.10)
+=== Epoch [6/20] Finished (183.7s) ===
+    Train Loss: 115.13 nats | Test Loss: 112.53 nats (Lx: 84.84, Lz: 27.69)
+    [Checkpoint] New best test loss: 112.53 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [7/20] Batch [150/469] Loss: 110.83 (Lx: 81.99, Lz: 28.84)
+  Epoch [7/20] Batch [300/469] Loss: 110.53 (Lx: 82.88, Lz: 27.65)
+  Epoch [7/20] Batch [450/469] Loss: 109.90 (Lx: 80.44, Lz: 29.46)
+  Epoch [7/20] Batch [469/469] Loss: 109.84 (Lx: 81.26, Lz: 28.58)
+=== Epoch [7/20] Finished (182.5s) ===
+    Train Loss: 109.95 nats | Test Loss: 107.07 nats (Lx: 78.84, Lz: 28.23)
+    [Checkpoint] New best test loss: 107.07 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [8/20] Batch [150/469] Loss: 109.11 (Lx: 81.09, Lz: 28.02)
+  Epoch [8/20] Batch [300/469] Loss: 104.41 (Lx: 76.74, Lz: 27.67)
+  Epoch [8/20] Batch [450/469] Loss: 98.86 (Lx: 72.39, Lz: 26.47)
+  Epoch [8/20] Batch [469/469] Loss: 99.64 (Lx: 72.67, Lz: 26.97)
+=== Epoch [8/20] Finished (182.7s) ===
+    Train Loss: 105.65 nats | Test Loss: 100.68 nats (Lx: 72.93, Lz: 27.75)
+    [Checkpoint] New best test loss: 100.68 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [9/20] Batch [150/469] Loss: 104.38 (Lx: 76.35, Lz: 28.03)
+  Epoch [9/20] Batch [300/469] Loss: 102.05 (Lx: 73.94, Lz: 28.11)
+  Epoch [9/20] Batch [450/469] Loss: 94.56 (Lx: 65.91, Lz: 28.65)
+  Epoch [9/20] Batch [469/469] Loss: 102.52 (Lx: 74.17, Lz: 28.35)
+=== Epoch [9/20] Finished (180.0s) ===
+    Train Loss: 102.22 nats | Test Loss: 100.00 nats (Lx: 71.87, Lz: 28.14)
+    [Checkpoint] New best test loss: 100.00 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [10/20] Batch [150/469] Loss: 102.39 (Lx: 73.61, Lz: 28.78)
+  Epoch [10/20] Batch [300/469] Loss: 100.64 (Lx: 71.23, Lz: 29.42)
+  Epoch [10/20] Batch [450/469] Loss: 101.92 (Lx: 74.27, Lz: 27.65)
+  Epoch [10/20] Batch [469/469] Loss: 99.39 (Lx: 71.94, Lz: 27.45)
+=== Epoch [10/20] Finished (177.7s) ===
+    Train Loss: 100.37 nats | Test Loss: 98.31 nats (Lx: 70.27, Lz: 28.05)
+    [Checkpoint] New best test loss: 98.31 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [11/20] Batch [150/469] Loss: 101.32 (Lx: 73.47, Lz: 27.85)
+  Epoch [11/20] Batch [300/469] Loss: 99.83 (Lx: 70.44, Lz: 29.39)
+  Epoch [11/20] Batch [450/469] Loss: 95.80 (Lx: 67.89, Lz: 27.91)
+  Epoch [11/20] Batch [469/469] Loss: 101.78 (Lx: 73.53, Lz: 28.25)
+=== Epoch [11/20] Finished (178.4s) ===
+    Train Loss: 99.57 nats | Test Loss: 96.39 nats (Lx: 69.42, Lz: 26.98)
+    [Checkpoint] New best test loss: 96.39 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [12/20] Batch [150/469] Loss: 99.69 (Lx: 70.85, Lz: 28.84)
+  Epoch [12/20] Batch [300/469] Loss: 101.30 (Lx: 73.55, Lz: 27.74)
+  Epoch [12/20] Batch [450/469] Loss: 97.93 (Lx: 71.46, Lz: 26.47)
+  Epoch [12/20] Batch [469/469] Loss: 99.79 (Lx: 71.14, Lz: 28.66)
+=== Epoch [12/20] Finished (177.9s) ===
+    Train Loss: 98.60 nats | Test Loss: 98.63 nats (Lx: 70.58, Lz: 28.05)
+  Epoch [13/20] Batch [150/469] Loss: 97.37 (Lx: 68.86, Lz: 28.51)
+  Epoch [13/20] Batch [300/469] Loss: 92.53 (Lx: 66.29, Lz: 26.24)
+  Epoch [13/20] Batch [450/469] Loss: 103.25 (Lx: 73.13, Lz: 30.11)
+  Epoch [13/20] Batch [469/469] Loss: 95.91 (Lx: 66.04, Lz: 29.87)
+=== Epoch [13/20] Finished (178.2s) ===
+    Train Loss: 97.75 nats | Test Loss: 97.11 nats (Lx: 68.00, Lz: 29.12)
+  Epoch [14/20] Batch [150/469] Loss: 93.70 (Lx: 66.95, Lz: 26.76)
+  Epoch [14/20] Batch [300/469] Loss: 96.23 (Lx: 67.95, Lz: 28.28)
+  Epoch [14/20] Batch [450/469] Loss: 97.27 (Lx: 68.87, Lz: 28.41)
+  Epoch [14/20] Batch [469/469] Loss: 94.33 (Lx: 66.04, Lz: 28.28)
+=== Epoch [14/20] Finished (178.2s) ===
+    Train Loss: 96.90 nats | Test Loss: 94.42 nats (Lx: 66.53, Lz: 27.89)
+    [Checkpoint] New best test loss: 94.42 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [15/20] Batch [150/469] Loss: 96.99 (Lx: 66.89, Lz: 30.10)
+  Epoch [15/20] Batch [300/469] Loss: 97.23 (Lx: 68.83, Lz: 28.40)
+  Epoch [15/20] Batch [450/469] Loss: 100.13 (Lx: 70.65, Lz: 29.49)
+  Epoch [15/20] Batch [469/469] Loss: 93.82 (Lx: 66.92, Lz: 26.90)
+=== Epoch [15/20] Finished (177.7s) ===
+    Train Loss: 96.18 nats | Test Loss: 95.32 nats (Lx: 67.24, Lz: 28.08)
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [16/20] Batch [150/469] Loss: 94.16 (Lx: 66.41, Lz: 27.75)
+  Epoch [16/20] Batch [300/469] Loss: 87.73 (Lx: 61.83, Lz: 25.90)
+  Epoch [16/20] Batch [450/469] Loss: 94.95 (Lx: 66.23, Lz: 28.72)
+  Epoch [16/20] Batch [469/469] Loss: 99.51 (Lx: 71.20, Lz: 28.30)
+=== Epoch [16/20] Finished (177.3s) ===
+    Train Loss: 95.76 nats | Test Loss: 94.35 nats (Lx: 66.11, Lz: 28.25)
+    [Checkpoint] New best test loss: 94.35 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [17/20] Batch [150/469] Loss: 90.64 (Lx: 64.08, Lz: 26.56)
+  Epoch [17/20] Batch [300/469] Loss: 98.34 (Lx: 69.70, Lz: 28.64)
+  Epoch [17/20] Batch [450/469] Loss: 94.62 (Lx: 65.56, Lz: 29.06)
+  Epoch [17/20] Batch [469/469] Loss: 98.18 (Lx: 70.09, Lz: 28.09)
+=== Epoch [17/20] Finished (176.8s) ===
+    Train Loss: 95.68 nats | Test Loss: 94.24 nats (Lx: 65.93, Lz: 28.30)
+    [Checkpoint] New best test loss: 94.24 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [18/20] Batch [150/469] Loss: 95.98 (Lx: 67.13, Lz: 28.85)
+  Epoch [18/20] Batch [300/469] Loss: 98.41 (Lx: 70.26, Lz: 28.15)
+  Epoch [18/20] Batch [450/469] Loss: 95.26 (Lx: 67.03, Lz: 28.23)
+  Epoch [18/20] Batch [469/469] Loss: 90.51 (Lx: 61.91, Lz: 28.60)
+=== Epoch [18/20] Finished (176.8s) ===
+    Train Loss: 94.66 nats | Test Loss: 92.92 nats (Lx: 64.45, Lz: 28.47)
+    [Checkpoint] New best test loss: 92.92 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [19/20] Batch [150/469] Loss: 91.30 (Lx: 64.46, Lz: 26.84)
+  Epoch [19/20] Batch [300/469] Loss: 94.30 (Lx: 65.11, Lz: 29.19)
+  Epoch [19/20] Batch [450/469] Loss: 95.49 (Lx: 66.24, Lz: 29.25)
+  Epoch [19/20] Batch [469/469] Loss: 97.63 (Lx: 69.25, Lz: 28.37)
+=== Epoch [19/20] Finished (177.8s) ===
+    Train Loss: 94.60 nats | Test Loss: 93.49 nats (Lx: 65.77, Lz: 27.73)
+  Epoch [20/20] Batch [150/469] Loss: 92.64 (Lx: 63.49, Lz: 29.15)
+  Epoch [20/20] Batch [300/469] Loss: 96.42 (Lx: 67.31, Lz: 29.11)
+  Epoch [20/20] Batch [450/469] Loss: 87.60 (Lx: 59.80, Lz: 27.80)
+  Epoch [20/20] Batch [469/469] Loss: 88.39 (Lx: 61.34, Lz: 27.05)
+=== Epoch [20/20] Finished (177.6s) ===
+    Train Loss: 93.90 nats | Test Loss: 93.09 nats (Lx: 65.05, Lz: 28.04)
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+
+[Training Complete] Total time: 3644.3s (60.74 mins), Best Test Loss: 92.92 nats
+[Metrics] Saved benchmark metrics to E:\机器学习-期末\outputs\metrics.json
+[Finished] All evaluation and visualization figures ready for final report!
+
+[DRAW Setup] Running on device: cuda
+[GPU Details] NVIDIA GeForce RTX 5060 Laptop GPU
+[Dataset] Loading Binarized MNIST (batch_size=128)...
+[Dataset] Train samples: 60000, Test samples: 10000
+[Model Config - Strict ICML 2015 Table 3] T=64, z_size=100, read_N=2, write_N=5, enc_size=256, dec_size=256
+[Resume] Loading checkpoint from E:\机器学习-期末\outputs\draw_model_best.pt...
+[Resume] Resuming from epoch 19, previous best test loss: 92.92 nats
+[Training] Commencing training from epoch 19 to 40...
+  Epoch [19/40] Batch [150/469] Loss: 97.37 (Lx: 69.00, Lz: 28.36)
+  Epoch [19/40] Batch [300/469] Loss: 96.33 (Lx: 66.40, Lz: 29.93)
+  Epoch [19/40] Batch [450/469] Loss: 93.44 (Lx: 65.45, Lz: 27.99)
+  Epoch [19/40] Batch [469/469] Loss: 96.24 (Lx: 65.89, Lz: 30.35)
+=== Epoch [19/40] Finished (179.9s) ===
+    Train Loss: 94.30 nats | Test Loss: 93.36 nats (Lx: 64.06, Lz: 29.29)
+  Epoch [20/40] Batch [150/469] Loss: 90.51 (Lx: 62.92, Lz: 27.59)
+  Epoch [20/40] Batch [300/469] Loss: 94.27 (Lx: 66.14, Lz: 28.12)
+  Epoch [20/40] Batch [450/469] Loss: 97.78 (Lx: 68.76, Lz: 29.02)
+  Epoch [20/40] Batch [469/469] Loss: 99.06 (Lx: 69.51, Lz: 29.55)
+=== Epoch [20/40] Finished (229.8s) ===
+    Train Loss: 93.81 nats | Test Loss: 92.90 nats (Lx: 63.99, Lz: 28.91)
+    [Checkpoint] New best test loss: 92.90 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [21/40] Batch [150/469] Loss: 96.64 (Lx: 67.77, Lz: 28.87)
+  Epoch [21/40] Batch [300/469] Loss: 96.81 (Lx: 66.75, Lz: 30.06)
+  Epoch [21/40] Batch [450/469] Loss: 97.51 (Lx: 68.46, Lz: 29.06)
+  Epoch [21/40] Batch [469/469] Loss: 93.57 (Lx: 65.14, Lz: 28.43)
+=== Epoch [21/40] Finished (281.1s) ===
+    Train Loss: 94.10 nats | Test Loss: 92.59 nats (Lx: 64.19, Lz: 28.40)
+    [Checkpoint] New best test loss: 92.59 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [22/40] Batch [150/469] Loss: 92.76 (Lx: 64.77, Lz: 27.99)
+  Epoch [22/40] Batch [300/469] Loss: 98.47 (Lx: 67.14, Lz: 31.33)
+  Epoch [22/40] Batch [450/469] Loss: 90.80 (Lx: 63.85, Lz: 26.96)
+  Epoch [22/40] Batch [469/469] Loss: 97.08 (Lx: 66.80, Lz: 30.28)
+=== Epoch [22/40] Finished (317.7s) ===
+    Train Loss: 93.53 nats | Test Loss: 92.43 nats (Lx: 63.83, Lz: 28.60)
+    [Checkpoint] New best test loss: 92.43 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [23/40] Batch [150/469] Loss: 95.82 (Lx: 66.18, Lz: 29.64)
+  Epoch [23/40] Batch [300/469] Loss: 95.77 (Lx: 66.90, Lz: 28.87)
+
+[DRAW Setup] Running on device: cuda
+[GPU Details] NVIDIA GeForce RTX 5060 Laptop GPU
+[Dataset] Loading Binarized MNIST (batch_size=128)...
+[Dataset] Train samples: 60000, Test samples: 10000
+[Model Config - Strict ICML 2015 Table 3] T=64, z_size=100, read_N=2, write_N=5, enc_size=256, dec_size=256
+[Resume] Loading checkpoint from E:\机器学习-期末\outputs\draw_model_best.pt...
+[Resume] Updated Adam learning rate to 0.0003 for fine convergence
+[Resume] Resuming from epoch 23, previous best test loss: 92.43 nats (history len=22)
+[Training] Commencing training from epoch 23 to 60 (current lr=0.0003)...
+  Epoch [23/60] Batch [150/469] Loss: 91.32 (Lx: 63.15, Lz: 28.17)
+  Epoch [23/60] Batch [300/469] Loss: 92.68 (Lx: 63.66, Lz: 29.02)
+  Epoch [23/60] Batch [450/469] Loss: 90.06 (Lx: 61.96, Lz: 28.10)
+  Epoch [23/60] Batch [469/469] Loss: 90.70 (Lx: 62.96, Lz: 27.74)
+=== Epoch [23/60] Finished (309.7s) | lr=0.0003 ===
+    Train Loss: 90.99 nats | Test Loss: 89.76 nats (Lx: 61.60, Lz: 28.16)
+    [Checkpoint] New best test loss: 89.76 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [24/60] Batch [150/469] Loss: 91.50 (Lx: 63.25, Lz: 28.24)
+  Epoch [24/60] Batch [300/469] Loss: 93.60 (Lx: 65.38, Lz: 28.21)
+  Epoch [24/60] Batch [450/469] Loss: 92.96 (Lx: 64.12, Lz: 28.84)
+  Epoch [24/60] Batch [469/469] Loss: 93.54 (Lx: 64.62, Lz: 28.91)
+=== Epoch [24/60] Finished (261.5s) | lr=0.0003 ===
+    Train Loss: 90.38 nats | Test Loss: 89.68 nats (Lx: 61.56, Lz: 28.12)
+    [Checkpoint] New best test loss: 89.68 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [25/60] Batch [150/469] Loss: 89.55 (Lx: 61.43, Lz: 28.12)
+  Epoch [25/60] Batch [300/469] Loss: 91.57 (Lx: 62.86, Lz: 28.71)
+  Epoch [25/60] Batch [450/469] Loss: 86.77 (Lx: 60.01, Lz: 26.76)
+  Epoch [25/60] Batch [469/469] Loss: 86.85 (Lx: 58.38, Lz: 28.47)
+=== Epoch [25/60] Finished (258.7s) | lr=0.0003 ===
+    Train Loss: 90.11 nats | Test Loss: 89.11 nats (Lx: 60.84, Lz: 28.28)
+    [Checkpoint] New best test loss: 89.11 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [26/60] Batch [150/469] Loss: 85.43 (Lx: 58.77, Lz: 26.66)
+  Epoch [26/60] Batch [300/469] Loss: 88.77 (Lx: 60.87, Lz: 27.90)
+  Epoch [26/60] Batch [450/469] Loss: 90.03 (Lx: 61.73, Lz: 28.31)
+  Epoch [26/60] Batch [469/469] Loss: 88.11 (Lx: 60.01, Lz: 28.10)
+=== Epoch [26/60] Finished (267.0s) | lr=0.0003 ===
+    Train Loss: 89.89 nats | Test Loss: 88.90 nats (Lx: 60.45, Lz: 28.45)
+    [Checkpoint] New best test loss: 88.90 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [27/60] Batch [150/469] Loss: 91.27 (Lx: 62.90, Lz: 28.37)
+  Epoch [27/60] Batch [300/469] Loss: 87.14 (Lx: 59.34, Lz: 27.80)
+  Epoch [27/60] Batch [450/469] Loss: 91.56 (Lx: 62.86, Lz: 28.70)
+  Epoch [27/60] Batch [469/469] Loss: 90.21 (Lx: 61.82, Lz: 28.38)
+=== Epoch [27/60] Finished (341.0s) | lr=0.0003 ===
+    Train Loss: 89.72 nats | Test Loss: 88.73 nats (Lx: 60.39, Lz: 28.34)
+    [Checkpoint] New best test loss: 88.73 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [28/60] Batch [150/469] Loss: 90.48 (Lx: 62.10, Lz: 28.38)
+  Epoch [28/60] Batch [300/469] Loss: 88.62 (Lx: 60.57, Lz: 28.06)
+  Epoch [28/60] Batch [450/469] Loss: 89.74 (Lx: 61.88, Lz: 27.85)
+  Epoch [28/60] Batch [469/469] Loss: 89.21 (Lx: 61.18, Lz: 28.04)
+=== Epoch [28/60] Finished (269.3s) | lr=0.0003 ===
+    Train Loss: 89.45 nats | Test Loss: 88.56 nats (Lx: 60.63, Lz: 27.93)
+    [Checkpoint] New best test loss: 88.56 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [29/60] Batch [150/469] Loss: 90.94 (Lx: 62.07, Lz: 28.88)
+  Epoch [29/60] Batch [300/469] Loss: 89.53 (Lx: 61.76, Lz: 27.76)
+  Epoch [29/60] Batch [450/469] Loss: 90.59 (Lx: 62.84, Lz: 27.74)
+  Epoch [29/60] Batch [469/469] Loss: 88.47 (Lx: 59.82, Lz: 28.65)
+=== Epoch [29/60] Finished (297.5s) | lr=0.0003 ===
+    Train Loss: 89.40 nats | Test Loss: 88.54 nats (Lx: 60.68, Lz: 27.85)
+    [Checkpoint] New best test loss: 88.54 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [30/60] Batch [150/469] Loss: 84.31 (Lx: 57.49, Lz: 26.82)
+  Epoch [30/60] Batch [300/469] Loss: 90.28 (Lx: 62.12, Lz: 28.16)
+  Epoch [30/60] Batch [450/469] Loss: 92.65 (Lx: 62.87, Lz: 29.78)
+  Epoch [30/60] Batch [469/469] Loss: 90.41 (Lx: 61.89, Lz: 28.51)
+=== Epoch [30/60] Finished (253.8s) | lr=0.0003 ===
+    Train Loss: 89.25 nats | Test Loss: 88.18 nats (Lx: 60.39, Lz: 27.79)
+    [Checkpoint] New best test loss: 88.18 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [31/60] Batch [150/469] Loss: 91.40 (Lx: 62.57, Lz: 28.83)
+  Epoch [31/60] Batch [300/469] Loss: 88.70 (Lx: 60.31, Lz: 28.39)
+  Epoch [31/60] Batch [450/469] Loss: 88.78 (Lx: 61.15, Lz: 27.63)
+  Epoch [31/60] Batch [469/469] Loss: 94.04 (Lx: 64.74, Lz: 29.30)
+=== Epoch [31/60] Finished (253.8s) | lr=0.0003 ===
+    Train Loss: 89.21 nats | Test Loss: 88.46 nats (Lx: 60.50, Lz: 27.96)
+  Epoch [32/60] Batch [150/469] Loss: 91.83 (Lx: 62.47, Lz: 29.35)
+  Epoch [32/60] Batch [300/469] Loss: 88.77 (Lx: 60.55, Lz: 28.21)
+  Epoch [32/60] Batch [450/469] Loss: 89.97 (Lx: 62.13, Lz: 27.83)
+  Epoch [32/60] Batch [469/469] Loss: 87.29 (Lx: 59.56, Lz: 27.73)
+=== Epoch [32/60] Finished (292.8s) | lr=0.0003 ===
+    Train Loss: 89.05 nats | Test Loss: 88.33 nats (Lx: 59.96, Lz: 28.37)
+  Epoch [33/60] Batch [150/469] Loss: 86.93 (Lx: 59.22, Lz: 27.70)
+  Epoch [33/60] Batch [300/469] Loss: 89.54 (Lx: 61.31, Lz: 28.22)
+  Epoch [33/60] Batch [450/469] Loss: 90.95 (Lx: 62.68, Lz: 28.27)
+  Epoch [33/60] Batch [469/469] Loss: 89.02 (Lx: 59.54, Lz: 29.47)
+=== Epoch [33/60] Finished (261.2s) | lr=0.0003 ===
+    Train Loss: 88.99 nats | Test Loss: 88.00 nats (Lx: 59.74, Lz: 28.26)
+    [Checkpoint] New best test loss: 88.00 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [34/60] Batch [150/469] Loss: 90.26 (Lx: 62.02, Lz: 28.24)
+  Epoch [34/60] Batch [300/469] Loss: 90.35 (Lx: 61.67, Lz: 28.68)
+  Epoch [34/60] Batch [450/469] Loss: 90.17 (Lx: 61.45, Lz: 28.72)
+  Epoch [34/60] Batch [469/469] Loss: 88.86 (Lx: 60.29, Lz: 28.57)
+=== Epoch [34/60] Finished (371.2s) | lr=0.0003 ===
+    Train Loss: 88.81 nats | Test Loss: 88.24 nats (Lx: 59.75, Lz: 28.49)
+  Epoch [35/60] Batch [150/469] Loss: 88.42 (Lx: 60.23, Lz: 28.20)
+  Epoch [35/60] Batch [300/469] Loss: 87.52 (Lx: 58.91, Lz: 28.62)
+  Epoch [35/60] Batch [450/469] Loss: 94.31 (Lx: 64.68, Lz: 29.64)
+  Epoch [35/60] Batch [469/469] Loss: 88.73 (Lx: 60.49, Lz: 28.24)
+=== Epoch [35/60] Finished (588.9s) | lr=0.0003 ===
+    Train Loss: 88.79 nats | Test Loss: 88.50 nats (Lx: 60.01, Lz: 28.48)
+  Epoch [36/60] Batch [150/469] Loss: 85.77 (Lx: 58.00, Lz: 27.77)
+  Epoch [36/60] Batch [300/469] Loss: 88.21 (Lx: 60.20, Lz: 28.01)
+  Epoch [36/60] Batch [450/469] Loss: 89.95 (Lx: 60.72, Lz: 29.23)
+  Epoch [36/60] Batch [469/469] Loss: 88.02 (Lx: 59.47, Lz: 28.55)
+=== Epoch [36/60] Finished (585.9s) | lr=0.0003 ===
+    Train Loss: 88.72 nats | Test Loss: 87.84 nats (Lx: 59.42, Lz: 28.42)
+    [Checkpoint] New best test loss: 87.84 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [37/60] Batch [150/469] Loss: 84.88 (Lx: 57.33, Lz: 27.55)
+  Epoch [37/60] Batch [300/469] Loss: 92.12 (Lx: 62.89, Lz: 29.23)
+  Epoch [37/60] Batch [450/469] Loss: 89.35 (Lx: 60.38, Lz: 28.97)
+  Epoch [37/60] Batch [469/469] Loss: 91.37 (Lx: 62.76, Lz: 28.62)
+=== Epoch [37/60] Finished (491.7s) | lr=0.0003 ===
+    Train Loss: 88.61 nats | Test Loss: 87.77 nats (Lx: 59.76, Lz: 28.00)
+    [Checkpoint] New best test loss: 87.77 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [38/60] Batch [150/469] Loss: 86.93 (Lx: 58.92, Lz: 28.02)
+  Epoch [38/60] Batch [300/469] Loss: 84.72 (Lx: 57.78, Lz: 26.95)
+  Epoch [38/60] Batch [450/469] Loss: 92.31 (Lx: 63.52, Lz: 28.79)
+  Epoch [38/60] Batch [469/469] Loss: 84.72 (Lx: 57.07, Lz: 27.66)
+=== Epoch [38/60] Finished (544.4s) | lr=0.0003 ===
+    Train Loss: 88.47 nats | Test Loss: 87.83 nats (Lx: 59.82, Lz: 28.02)
+  Epoch [39/60] Batch [150/469] Loss: 87.00 (Lx: 59.22, Lz: 27.78)
+  Epoch [39/60] Batch [300/469] Loss: 83.22 (Lx: 56.66, Lz: 26.56)
+  Epoch [39/60] Batch [450/469] Loss: 85.82 (Lx: 58.07, Lz: 27.74)
+  Epoch [39/60] Batch [469/469] Loss: 88.73 (Lx: 60.17, Lz: 28.56)
+=== Epoch [39/60] Finished (414.2s) | lr=0.0003 ===
+    Train Loss: 88.37 nats | Test Loss: 87.62 nats (Lx: 59.29, Lz: 28.33)
+    [Checkpoint] New best test loss: 87.62 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [40/60] Batch [150/469] Loss: 88.81 (Lx: 59.97, Lz: 28.84)
+  Epoch [40/60] Batch [300/469] Loss: 87.36 (Lx: 58.84, Lz: 28.52)
+  Epoch [40/60] Batch [450/469] Loss: 86.30 (Lx: 57.17, Lz: 29.12)
+  Epoch [40/60] Batch [469/469] Loss: 92.58 (Lx: 63.04, Lz: 29.54)
+=== Epoch [40/60] Finished (390.7s) | lr=0.0003 ===
+    Train Loss: 88.27 nats | Test Loss: 88.01 nats (Lx: 59.61, Lz: 28.41)
+  Epoch [41/60] Batch [150/469] Loss: 85.79 (Lx: 58.00, Lz: 27.79)
+  Epoch [41/60] Batch [300/469] Loss: 84.93 (Lx: 58.01, Lz: 26.92)
+  Epoch [41/60] Batch [450/469] Loss: 88.52 (Lx: 59.71, Lz: 28.81)
+  Epoch [41/60] Batch [469/469] Loss: 87.47 (Lx: 59.38, Lz: 28.10)
+=== Epoch [41/60] Finished (585.7s) | lr=0.0003 ===
+    Train Loss: 88.18 nats | Test Loss: 87.37 nats (Lx: 59.26, Lz: 28.11)
+    [Checkpoint] New best test loss: 87.37 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [42/60] Batch [150/469] Loss: 91.58 (Lx: 63.06, Lz: 28.52)
+  Epoch [42/60] Batch [300/469] Loss: 87.31 (Lx: 59.62, Lz: 27.69)
+  Epoch [42/60] Batch [450/469] Loss: 91.47 (Lx: 62.45, Lz: 29.03)
+  Epoch [42/60] Batch [469/469] Loss: 87.62 (Lx: 59.56, Lz: 28.06)
+=== Epoch [42/60] Finished (383.2s) | lr=0.0003 ===
+    Train Loss: 88.20 nats | Test Loss: 87.39 nats (Lx: 59.26, Lz: 28.13)
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [43/60] Batch [150/469] Loss: 88.15 (Lx: 60.49, Lz: 27.67)
+  Epoch [43/60] Batch [300/469] Loss: 89.04 (Lx: 60.46, Lz: 28.57)
+  Epoch [43/60] Batch [450/469] Loss: 89.13 (Lx: 61.26, Lz: 27.87)
+  Epoch [43/60] Batch [469/469] Loss: 89.16 (Lx: 60.77, Lz: 28.38)
+=== Epoch [43/60] Finished (380.4s) | lr=0.0003 ===
+    Train Loss: 88.09 nats | Test Loss: 87.23 nats (Lx: 59.07, Lz: 28.16)
+    [Checkpoint] New best test loss: 87.23 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [44/60] Batch [150/469] Loss: 87.81 (Lx: 59.35, Lz: 28.46)
+  Epoch [44/60] Batch [300/469] Loss: 89.06 (Lx: 60.76, Lz: 28.30)
+  Epoch [44/60] Batch [450/469] Loss: 84.59 (Lx: 56.95, Lz: 27.64)
+  Epoch [44/60] Batch [469/469] Loss: 87.40 (Lx: 59.52, Lz: 27.88)
+=== Epoch [44/60] Finished (561.9s) | lr=0.0003 ===
+    Train Loss: 87.96 nats | Test Loss: 87.47 nats (Lx: 59.46, Lz: 28.01)
+  Epoch [45/60] Batch [150/469] Loss: 86.28 (Lx: 58.84, Lz: 27.44)
+  Epoch [45/60] Batch [300/469] Loss: 89.51 (Lx: 61.46, Lz: 28.04)
+  Epoch [45/60] Batch [450/469] Loss: 83.28 (Lx: 56.04, Lz: 27.23)
+  Epoch [45/60] Batch [469/469] Loss: 86.79 (Lx: 58.70, Lz: 28.09)
+=== Epoch [45/60] Finished (483.3s) | lr=0.0003 ===
+    Train Loss: 88.04 nats | Test Loss: 87.37 nats (Lx: 59.47, Lz: 27.91)
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [46/60] Batch [150/469] Loss: 88.11 (Lx: 60.59, Lz: 27.52)
+  Epoch [46/60] Batch [300/469] Loss: 88.73 (Lx: 60.26, Lz: 28.47)
+  Epoch [46/60] Batch [450/469] Loss: 85.02 (Lx: 57.48, Lz: 27.54)
+  Epoch [46/60] Batch [469/469] Loss: 88.99 (Lx: 60.41, Lz: 28.58)
+=== Epoch [46/60] Finished (586.7s) | lr=0.0003 ===
+    Train Loss: 88.00 nats | Test Loss: 87.35 nats (Lx: 59.48, Lz: 27.87)
+  Epoch [47/60] Batch [150/469] Loss: 87.89 (Lx: 60.12, Lz: 27.77)
+  Epoch [47/60] Batch [300/469] Loss: 89.53 (Lx: 60.69, Lz: 28.84)
+  Epoch [47/60] Batch [450/469] Loss: 84.66 (Lx: 56.60, Lz: 28.06)
+  Epoch [47/60] Batch [469/469] Loss: 92.99 (Lx: 63.86, Lz: 29.13)
+=== Epoch [47/60] Finished (591.3s) | lr=0.0003 ===
+    Train Loss: 87.86 nats | Test Loss: 87.39 nats (Lx: 59.41, Lz: 27.98)
+  Epoch [48/60] Batch [150/469] Loss: 90.45 (Lx: 62.13, Lz: 28.32)
+  Epoch [48/60] Batch [300/469] Loss: 92.30 (Lx: 64.00, Lz: 28.30)
+  Epoch [48/60] Batch [450/469] Loss: 88.08 (Lx: 60.03, Lz: 28.05)
+  Epoch [48/60] Batch [469/469] Loss: 82.95 (Lx: 55.52, Lz: 27.43)
+=== Epoch [48/60] Finished (592.3s) | lr=0.0003 ===
+    Train Loss: 87.81 nats | Test Loss: 87.38 nats (Lx: 58.96, Lz: 28.42)
+    [Scheduler] Test loss plateaued -> reducing lr from 0.0003 to 0.00015
+Generation evolution plot saved to E:\机器学习-期末\outputs\generation_evolution.png
+Reconstruction comparison plot saved to E:\机器学习-期末\outputs\reconstruction_evolution.png
+Drawing GIF saved to E:\机器学习-期末\outputs\drawing_process.gif
+Loss curves saved to E:\机器学习-期末\outputs\loss_curves.png
+  Epoch [49/60] Batch [150/469] Loss: 83.50 (Lx: 55.68, Lz: 27.82)
+  Epoch [49/60] Batch [300/469] Loss: 88.66 (Lx: 60.55, Lz: 28.11)
+  Epoch [49/60] Batch [450/469] Loss: 88.49 (Lx: 59.23, Lz: 29.26)
+  Epoch [49/60] Batch [469/469] Loss: 86.04 (Lx: 58.40, Lz: 27.64)
+=== Epoch [49/60] Finished (593.7s) | lr=0.00015 ===
+    Train Loss: 87.32 nats | Test Loss: 86.79 nats (Lx: 58.85, Lz: 27.94)
+    [Checkpoint] New best test loss: 86.79 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [50/60] Batch [150/469] Loss: 86.85 (Lx: 58.99, Lz: 27.86)
+  Epoch [50/60] Batch [300/469] Loss: 90.50 (Lx: 61.07, Lz: 29.43)
+  Epoch [50/60] Batch [450/469] Loss: 85.72 (Lx: 57.47, Lz: 28.25)
+  Epoch [50/60] Batch [469/469] Loss: 85.32 (Lx: 57.58, Lz: 27.74)
+=== Epoch [50/60] Finished (591.1s) | lr=0.00015 ===
+    Train Loss: 87.19 nats | Test Loss: 86.68 nats (Lx: 58.76, Lz: 27.92)
+    [Checkpoint] New best test loss: 86.68 nats, saved to E:\机器学习-期末\outputs\draw_model_best.pt
+  Epoch [51/60] Batch [150/469] Loss: 89.45 (Lx: 60.49, Lz: 28.96)
